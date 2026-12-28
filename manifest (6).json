@@ -1,0 +1,18 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "fullscreen",
+  "name": "khadkakiran739-hash.github",
+  "orientation": "any",
+  "scope": "/cars racing 3D/",
+  "short_name": "khadkakiran739-hash.github",
+  "start_url": "/cars racing 3D/",
+  "theme_color": "#ffffff",
+  "id": "/cars racing 3D/",
+  "lang": "en",
+  "categories": [
+    "cars",
+    "entertainment",
+    "games"
+  ]
+}
