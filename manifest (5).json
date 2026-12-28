@@ -1,0 +1,23 @@
+{
+  "background_color": "hsv(0, 0%, 0%)",
+  "dir": "auto",
+  "display": "fullscreen",
+  "name": "khadkakiran739-hash.github",
+  "orientation": "landscape",
+  "scope": "/cars racing 3D/",
+  "short_name": "khadkakiran739-hash.github",
+  "start_url": "/cars racing 3D/",
+  "theme_color": "#ffffff",
+  "description": "My First App is an exciting car racing game. Enjoy racing, earn coins and have fun!",
+  "id": "/cars racing 3D/",
+  "lang": "en",
+  "display_override": [
+    "fullscreen",
+    "window-controls-overlay"
+  ],
+  "categories": [
+    "cars",
+    "entertainment",
+    "games"
+  ]
+}
